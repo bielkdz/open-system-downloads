@@ -1,0 +1,13 @@
+{
+  "product": "br.com.opensystem.gerente",
+  "version": "1.0.5",
+  "notes": "Busca por nome ou código nas movimentações e entrada de estoque sem motivo manual. Mantém dívida antiga e atualizador próprio.",
+  "pub_date": "2026-12-28T22:35:40.595Z",
+  "sha256": "af2672306ef88e7a571486388b07ec2c7f29e9aa52d3871eaf98b100fe6cab47",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.5/Open-System-Monitor-Gerente-1.0.5-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV3Zvclkrc1hOSUhTUTd1ZkJqU09BclhSM0ZUdzdHK3d0YVRXWXhmT3d3MWdZR29EV3I4K0FzdTRLczdVZUxkcTkyTlNNVjFLdXdOTS9mUStRVEk4VGF1T2M5MkNBcWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk3MzM5CWZpbGU6T3BlbiBTeXN0ZW0gTW9uaXRvciBHZXJlbnRlXzEuMC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNQpwY3lpMXFLS1p2NktSKzhJcnl1OFVoWW9IUmE5Sy92L29RWTM4c0RVNHlwN3Qrbm1mRitBd21odE1iRllrNkppT1lkcUZlL01QN1JjM243R0dKbkFDZz09Cg=="
+    }
+  }
+}
