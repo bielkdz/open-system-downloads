@@ -1,13 +1,15 @@
 # Open System Monitor do Gerente — Windows
 
-## [Baixar a versão atual (1.0.10)](https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.10/Open-System-Monitor-Gerente-1.0.10-setup.exe)
+## [Baixar a versão atual (1.0.11)](https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.11/Open-System-Monitor-Gerente-1.0.11-setup.exe)
 
 Instale sobre a versão anterior do Monitor do Gerente. Não é o instalador do PDV.
 
+- Redução de consultas repetidas ao catálogo após salvar, ajustar ou excluir produtos.
+- Avisos de indisponibilidade mais claros, sem confirmar salvamentos que não foram concluídos.
 - Ao editar um produto, mantém posição da lista, pesquisa, categoria e página.
 - Ajuste do estoque atual no próprio cadastro do produto, com motivo opcional e histórico.
 - Listas de produtos, estoque, projeção e busca da precificação em ordem alfabética.
-- Precificação com consulta pontual e menos leituras do catálogo; aviso claro se a cota do Firebase se esgotar.
+- Precificação com consulta pontual e menos leituras do catálogo; consulta pontual preserva a conferência.
 - Inclusão ou alteração do código de barras no produto existente, com proteção contra duplicidade e preservação do código interno, estoque e histórico.
 - Visão geral com lucro estimado e ticket médio atualizados em tempo real pelo resumo confirmado do PDV.
 - Busca por nome ou código de barras nas movimentações.
@@ -17,6 +19,7 @@ Instale sobre a versão anterior do Monitor do Gerente. Não é o instalador do 
 A partir da versão 1.0.5, use **Atualizações** no aplicativo para verificar futuras versões. O lucro estimado não inclui despesas operacionais, tributos e taxas; a estimativa inclui itens com custo cadastrado e pode ser parcial; sem custos suficientes, o valor fica indisponível.
 
 ### Versões anteriores
+- [1.0.10](./1.0.10/)
 - [1.0.9](./1.0.9/)
 - [1.0.8](./1.0.8/)
 - [1.0.7](./1.0.7/)

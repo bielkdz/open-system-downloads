@@ -1,13 +1,13 @@
 {
   "product": "br.com.opensystem.gerente",
-  "version": "1.0.10",
-  "notes": "Preserva a posição, a pesquisa, a categoria e a página do catálogo ao editar produtos.",
-  "pub_date": "2026-12-30T13:33:57.963Z",
-  "sha256": "1478d4bc0c00008a2bf9a4ef2df3e7a5c8f4036e47a840519cc30270ad1bbf1a",
+  "version": "1.0.11",
+  "notes": "Otimiza consultas de catálogo e estoque, mantendo a atualização manual. Melhora os avisos de indisponibilidade sem confirmar operações não concluídas.",
+  "pub_date": "2026-12-30T18:52:51.847Z",
+  "sha256": "d45d7e51f0aa78f2cfc99d1e35d702252d72a6f4e0906831a789cebe7d971440",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.10/Open-System-Monitor-Gerente-1.0.10-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV3Zvclkrc1hOSU83dHpWL29tV05WN2NzeE9oQmRXS3lBVUpNRG1jd2pNSE5KOU1YMHB2Q3JoOEYvZVUrTXErTkI0d09MMjF2eXBUNHJ1OXl2eTRuZTU3QmRSeTQrTlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM3NjM3CWZpbGU6T3BlbiBTeXN0ZW0gTW9uaXRvciBHZXJlbnRlXzEuMC4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEwCnZqS2h5ZVBIMEFVUVhyaCtqZDgwTkJSb2hBNGxteVJlaGJmT0xzcHIzQm5MclcyNGpWcXhiaTJQYUl6RVViSFZiTkRyb2NGNEV2STRCb0xVRHRmZ0FBPT0K"
+      "url": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.11/Open-System-Monitor-Gerente-1.0.11-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV3Zvclkrc1hOSURQaTVldjNLZzVOZkdicEpWWUM2RHpwK3Z4dTl3Ykk0dlhmYTJQWEpQaUNETFlGUTY1NENvc3YvMndTREhTYVYwUHl1ZDNoeXJPeFdVL0VlcDFvR0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU2NzcxCWZpbGU6T3BlbiBTeXN0ZW0gTW9uaXRvciBHZXJlbnRlXzEuMC4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjExCk5MTnVqR3FhSlpDSlZBSUdncEllbzVWcWFwM21oTklhQTd4Rm1oTGpBa1o5REU5UENlZHBvVENKSTBJdm13UkJzZGlGS2UrdjFGZVpYMjRrS1ZNb0R3PT0K"
     }
   }
 }
