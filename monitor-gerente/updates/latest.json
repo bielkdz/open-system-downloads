@@ -1,13 +1,13 @@
 {
   "product": "br.com.opensystem.gerente",
-  "version": "1.0.8",
-  "notes": "Edição e inclusão de código de barras em produtos existentes, com validação de duplicidade e preservação da identidade, estoque e histórico.",
-  "pub_date": "2026-12-30T03:39:21.095Z",
-  "sha256": "ce27b080b6b177abcc4bf0faee013ce9ead31600032e31c5a088d5f8e4f6a4a7",
+  "version": "1.0.9",
+  "notes": "Edição do estoque atual com motivo opcional e histórico, catálogo em ordem alfabética e precificação otimizada para reduzir leituras no Firebase.",
+  "pub_date": "2026-12-30T12:15:01.337Z",
+  "sha256": "c9a14b27d49385b1e4ee100ed587cfdee017bc8f98a57a26f522a9056469c26b",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.8/Open-System-Monitor-Gerente-1.0.8-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV3Zvclkrc1hOSUl2bkt4TFM1VEk2YWNseXFsYmp1Y2pEWEl2SlFKZ3A0SWJaSWlNVDk1RmNGQXdiaTRvT3l3OGFrRUh5SlhmSTBjcGNCTDNYeWo3QzE1ZjNLNXVlWEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAxOTYwCWZpbGU6T3BlbiBTeXN0ZW0gTW9uaXRvciBHZXJlbnRlXzEuMC44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOApnLzd0ZHRoKzV5ZXB1b053dmg5RmJjRmZhT1FKQWhrNGs4UzhlODNJc1FMUXlGYTBZaW9QZVhKZU9lYmVlMlRpRmJWd05NV0JSTDRmOFVUTExLWVdCZz09Cg=="
+      "url": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.9/Open-System-Monitor-Gerente-1.0.9-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV3Zvclkrc1hOSUxaZE16YzhrbElSQTRrNG1zVTFXa2R3UUNIcElTeHQxVUhBa2EwRUxhdjdjUG1kcWN1eTFDRkZBdUttbmJhQWQxZzFVTHRSUTlOTENqN0FDaGdiUnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMyOTAwCWZpbGU6T3BlbiBTeXN0ZW0gTW9uaXRvciBHZXJlbnRlXzEuMC45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOQppUGlNKzUrd0dtNnBmbHpxVC83UlpneWJud3dHbmNlenVjSVhKOE82K2g3TFhubkNsNTM5SmRhSDM1TkNiZVhNSHE4VWhiVGdqVm1TY0RXbjFnVDVEQT09Cg=="
     }
   }
 }
