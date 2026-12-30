@@ -1,13 +1,13 @@
 {
   "product": "br.com.opensystem.gerente",
-  "version": "1.0.7",
-  "notes": "Lucro estimado e ticket médio são atualizados ao receber o resumo confirmado do PDV, sem consultar todas as vendas. Valores com custos parciais identificados.",
-  "pub_date": "2026-12-30T00:32:50.102Z",
-  "sha256": "c90e093dcb8878a8ba77b0163d4565d8fdc1f2f70dbc9352d4157fae042af6be",
+  "version": "1.0.8",
+  "notes": "Edição e inclusão de código de barras em produtos existentes, com validação de duplicidade e preservação da identidade, estoque e histórico.",
+  "pub_date": "2026-12-30T03:39:21.095Z",
+  "sha256": "ce27b080b6b177abcc4bf0faee013ce9ead31600032e31c5a088d5f8e4f6a4a7",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.7/Open-System-Monitor-Gerente-1.0.7-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV3Zvclkrc1hOSUlkenFHSFhZMzJOMjYxdXFtRHJ4MEFUZ043eCt0U21xNUxXVklReUZtQ1A3aTJNQU9SdkUrbjFRZU02KzdvRkttMTNCSnlVeDJjellrU29qWG5FcFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkwNzY5CWZpbGU6T3BlbiBTeXN0ZW0gTW9uaXRvciBHZXJlbnRlXzEuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNwpnTFBtTXRmSncxRVJQRGRGbEtkRFlLTXFGd2ZuMGtOeElMNUNEclVES1FlUnA5MVpjc1lMOGZRN2NKN3c0NmpnN3ZvV3NCclMyN1o2bU5qeXowR0VBQT09Cg=="
+      "url": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.8/Open-System-Monitor-Gerente-1.0.8-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV3Zvclkrc1hOSUl2bkt4TFM1VEk2YWNseXFsYmp1Y2pEWEl2SlFKZ3A0SWJaSWlNVDk1RmNGQXdiaTRvT3l3OGFrRUh5SlhmSTBjcGNCTDNYeWo3QzE1ZjNLNXVlWEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAxOTYwCWZpbGU6T3BlbiBTeXN0ZW0gTW9uaXRvciBHZXJlbnRlXzEuMC44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOApnLzd0ZHRoKzV5ZXB1b053dmg5RmJjRmZhT1FKQWhrNGs4UzhlODNJc1FMUXlGYTBZaW9QZVhKZU9lYmVlMlRpRmJWd05NV0JSTDRmOFVUTExLWVdCZz09Cg=="
     }
   }
 }
