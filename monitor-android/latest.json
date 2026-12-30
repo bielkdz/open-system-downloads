@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "br.com.opensystem.monitor.mobile",
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-android/1.0.3/Open-System-Monitor-1.0.3.apk",
-  "sha256": "30c9c821c14cf7107afd07a715e8d33298a689f5f5b21b6a9f634ecd1762f0d9",
-  "sizeBytes": 357349,
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-android/1.0.4/Open-System-Monitor-1.0.4.apk",
+  "sha256": "933f551455a01abedaf8876a8891f87981a572dfdc500c120086ef3259f39d9c",
+  "sizeBytes": 361445,
   "certificateSha256": "81aaa0d02b6349fef17db7888b962fad5ab41667b71725110a4f1a541f571c48"
 }
