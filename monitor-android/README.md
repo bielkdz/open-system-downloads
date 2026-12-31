@@ -1,6 +1,15 @@
 # Open System Monitor — Android
 
-## Versão oficial 1.0.6
+## Versão oficial 1.0.7
+
+[Baixar o APK oficial](https://github.com/bielkdz/open-system-downloads/blob/main/monitor-android/1.0.7/Open-System-Monitor-1.0.7.apk) (Android 9 ou superior).
+
+- Tela principal sem faixa extra no topo.
+- **Avisos de vendas** na barra lateral, com estado ligado/desligado.
+- Mantém as permissões do gerente da própria empresa, a configuração e a assinatura oficial.
+- Atualize por cima da 1.0.6, sem desinstalar.
+
+## Versão anterior 1.0.6
 
 [Baixar o APK oficial](https://github.com/bielkdz/open-system-downloads/blob/main/monitor-android/1.0.6/Open-System-Monitor-1.0.6.apk) (Android 9 ou superior).
 
