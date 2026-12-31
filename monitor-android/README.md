@@ -1,6 +1,15 @@
 # Open System Monitor — Android
 
-## Versão oficial 1.0.7
+## Versão oficial 1.0.8
+
+[Baixar o APK oficial](https://github.com/bielkdz/open-system-downloads/blob/main/monitor-android/1.0.8/Open-System-Monitor-1.0.8.apk) (Android 9 ou superior).
+
+- Em **Avisos de vendas**, opção de exibir valor e forma de pagamento, inclusive pagamentos divididos.
+- Detalhes somente mediante opt-in do aparelho; gerentes recebem as vendas da própria empresa e a versão pública da notificação fica genérica.
+- Mantém o painel sem faixa extra, menu lateral, identificador e assinatura oficial.
+- Atualize por cima da 1.0.7, sem desinstalar.
+
+## Versão anterior 1.0.7
 
 [Baixar o APK oficial](https://github.com/bielkdz/open-system-downloads/blob/main/monitor-android/1.0.7/Open-System-Monitor-1.0.7.apk) (Android 9 ou superior).
 
