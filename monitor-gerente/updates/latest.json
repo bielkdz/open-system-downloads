@@ -1,13 +1,13 @@
 {
   "product": "br.com.opensystem.gerente",
-  "version": "1.0.12",
-  "notes": "Financeiro: adicionar despesas, dar baixa com confirmação do servidor e consultar histórico separado de pagamentos.",
-  "pub_date": "2027-01-01T17:01:46.963Z",
-  "sha256": "b3295a8399372eeaf835b940d89a7120ae2e7a0415c721613d233ec9d1ea0a24",
+  "version": "1.0.13",
+  "notes": "Caixa: operador confirmado e horário; cadastros de clientes e operadores em áreas separadas.",
+  "pub_date": "2027-01-02T16:39:32.546Z",
+  "sha256": "e8bff9eef08ec83b993546d2ab3b1688494a886f5fe47ce102b607676dd69e73",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.12/Open-System-Monitor-Gerente-1.0.12-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV3Zvclkrc1hOSUhIaDU1R0dOS1gyS2tZVEdCdlkrQjI3S1M2djE2QzEvL1IvUVVBVlBPbXU5T1dhRlZjbk5kOS9NeXNmdlhVT3lLaHJjYzdBZzBIblFraUMxWERoNHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIyOTA2CWZpbGU6T3BlbiBTeXN0ZW0gTW9uaXRvciBHZXJlbnRlXzEuMC4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEyCmFNY1o2WXE5SSsrK244M2tIdjE0N3MyT1NsTTJUcDBVVUJ4d08wN3l3YUZPV25TeFhCVjE3cUJQN1VJUmxlQkhzd2ZneGswQlAwMXdjL25NbWFUL0FnPT0K"
+      "url": "https://raw.githubusercontent.com/bielkdz/open-system-downloads/main/monitor-gerente/1.0.13/Open-System-Monitor-Gerente-1.0.13-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTV3Zvclkrc1hOSU11OFZGWHpFYWNoK0dtQUpzbnBuQ3FoVE03RENCVFllbGgvT1B6dlNPWmdNK20vTkJDMlBEVFdYVG9waG1NaDVhc2Qra1JvbFRpUmVIZEhwaS8rYndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA3OTcxCWZpbGU6T3BlbiBTeXN0ZW0gTW9uaXRvciBHZXJlbnRlXzEuMC4xM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEzCmluY1JJT0o4VXduWU41bFE5RWF0WDQ4QnJHVXJJU0JmNnlmSnZFTjVReVNnUjhQS2dZY3BJb1JzOGd1a0xzdGhySTF5VFRIVU40TVlYUDZGeXJ1eEJnPT0K"
     }
   }
 }
